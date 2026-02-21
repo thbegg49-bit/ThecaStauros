@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThecaStauros Sanctuary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+        body { font-family: 'Playfair Display', serif; background-color: #FDFBF7; }
+        .flicker { animation: flicker 0.15s infinite alternate; }
+        @keyframes flicker { from { opacity: 0.8; transform: scale(1); } to { opacity: 1; transform: scale(1.05); } }
+</head>
+<body class="text-[#2C1810] min-h-screen flex flex-col">
+
+    <!-- Vatican Red Header -->
+    <header class="bg-[#8B0000] text-[#D4AF37] p-5 border-b-4 border-[#D4AF37] flex justify-between items-center shadow-xl sticky top-0 z-50">
+        <div class="flex items-center gap-2">
+            <span class="text-xl">🛡️</span>
+            <h1 class="font-bold tracking-tighter text-xl uppercase">ThecaStauros</h1>
+        </div>
+        <span class="bg-[#D4AF37] text-black text-[10px] px-2 py-1 font-bold rounded">WATERTOWN V1.0</span>
+    </header>
+
+    <!-- Sanctuary Content -->
+    <main class="flex-1 p-6 max-w-md mx-auto w-full pb-24">
+        
+        <!-- The Eternal Flame -->
+        <div class="bg-black h-48 mb-8 flex flex-col items-center justify-center border-b-2 border-[#8B0000] -mx-6 shadow-2xl relative">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#8B000033] to-transparent"></div>
+            <div class="w-4 h-8 bg-[#ffcc00] rounded-full flicker shadow-[0_0_25px_#ff4400] mb-1 z-10"></div>
+            <div class="w-8 h-24 bg-[#8B0000] rounded-t-md shadow-lg z-10"></div>
+        </div>
+
+        <!-- Sacred Text Parchment -->
+        <div class="bg-white border-2 border-[#D4AF37] p-8 shadow-2xl mb-8 relative">
+            <div class="absolute -top-3 left-6 bg-white px-3 text-[#8B0000] text-[10px] font-bold tracking-[0.2em]">DAILY REFLECTION</div>
+            <p class="italic text-xl leading-relaxed mb-6 text-amber-950">
+                "Do not be discouraged by the smallness of your numbers. Where the Lord is, there is a majority."
+            </p>
+            <p class="text-right font-bold text-[#8B0000] text-sm">— St. Peter Damian</p>
+        </div>
+
+        <!-- Parish Information -->
+        <section class="bg-white p-6 border border-amber-200 rounded-sm shadow-sm">
+            <h3 class="font-bold text-[#8B0000] border-b border-amber-100 mb-4 text-center uppercase tracking-widest text-xs">Watertown Collaborative</h3>
+            <div class="space-y-2 text-center text-sm">
+                <p><strong>Central Office:</strong> 26R Chestnut St, Watertown</p>
+                <p><strong>Phone:</strong> (617) 926-9680</p>
+            </div>
+            
+            <div class="mt-6 grid grid-cols-2 gap-3 text-[10px] font-bold uppercase tracking-tighter text-center">
+                <div class="bg-[#8B0000] text-white p-3 border border-[#D4AF37] hover:bg-red-900 transition-colors cursor-pointer">St. Patrick's</div>
+                <div class="bg-[#8B0000] text-white p-3 border border-[#D4AF37] hover:bg-red-900 transition-colors cursor-pointer">Sacred Heart</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-[#D4AF37] flex justify-around p-4 shadow-[0_-10px_20px_rgba(0,0,0,0.05)]">
+        <button class="flex flex-col items-center text-[#8B0000] group">
+            <span class="text-2xl mb-1">📜</span>
+            <span class="text-[9px] font-bold uppercase tracking-widest">Matins</span>
+        </button>
+        <button class="flex flex-col items-center text-gray-300">
+            <span class="text-2xl mb-1">📍</span>
+            <span class="text-[9px] font-bold uppercase tracking-widest">Locator</span>
+        </button>
+        <button class="flex flex-col items-center text-gray-300">
+            <span class="text-2xl mb-1">✝️</span>
+            <span class="text-[9px] font-bold uppercase tracking-widest">Oratory</span>
+        </button>
+        <button class="flex flex-col items-center text-gray-300">
+            <span class="text-2xl mb-1">📚</span>
+            <span class="text-[9px] font-bold uppercase tracking-widest">Desks</span>
+        </button>
+    </nav>
+
+</body>
+</html>
